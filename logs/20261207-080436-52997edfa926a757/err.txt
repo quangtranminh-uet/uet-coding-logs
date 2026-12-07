@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3x6rqckn\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jxr39soa\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hlzc2b8n\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-zusn9twe\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-u4ayj__l\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7hb1dnpy\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_2zlzc6c\main.py", line 9
+    return True
+    ^^^^^^^^^^^
+SyntaxError: 'return' outside function

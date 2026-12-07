@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_6fafs_d\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-sbmxv02b\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-va3mnjmj\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-tphm1krt\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-eosd_k4v\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2ktooplh\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-l6o9_jqm\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-5me4dps1\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0bp5fzvm\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-knbfx4r8\main.py", line 2
+    if a > b
+            ^
+SyntaxError: expected ':'

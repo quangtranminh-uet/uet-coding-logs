@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lg084_o9\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7359hg0v\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-oo_9zluk\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-4b86ix71\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lople1en\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-si8sz8dw\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-k6g_j54c\main.py", line 8
+    x = int(input())
+                    ^
+IndentationError: unindent does not match any outer indentation level

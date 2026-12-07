@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2d0gy3ms\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lgck6fsh\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7l88y34e\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-k4uu_mvw\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-vkxrjk91\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-fw4eirkp\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-igi6pbfe\main.py", line 9
+    curr = prev 1 + prev2
+                ^
+SyntaxError: invalid syntax
