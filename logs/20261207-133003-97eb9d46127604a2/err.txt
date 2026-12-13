@@ -1,0 +1,216 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-j7kqfinq\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-j7kqfinq\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-66dcsbar\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-66dcsbar\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-slz341w9\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-slz341w9\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ksr7pv76\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ksr7pv76\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-r02pzyjf\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-r02pzyjf\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-z6vklefy\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-z6vklefy\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gw4nm113\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gw4nm113\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-v_fesss7\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-v_fesss7\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-80rwiit5\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-80rwiit5\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-w2iaitvi\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-w2iaitvi\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dxoyxrbu\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dxoyxrbu\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nf92rlbh\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nf92rlbh\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7e4cx8vh\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7e4cx8vh\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-rsh589lk\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-rsh589lk\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qglvtp5_\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qglvtp5_\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-tgmi2zbd\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-tgmi2zbd\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-c8ycb5lv\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-c8ycb5lv\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-55h5kr7b\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-55h5kr7b\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-d54jq_pv\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-d54jq_pv\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-69ie0ci_\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-69ie0ci_\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-oi4nityp\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-oi4nityp\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-617pkeh7\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-617pkeh7\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ht8594lg\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ht8594lg\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-u07xlh_m\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-u07xlh_m\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined

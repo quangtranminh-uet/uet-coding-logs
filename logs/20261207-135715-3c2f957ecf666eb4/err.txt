@@ -1,0 +1,135 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xmgo5jly\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xmgo5jly\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0tocn32d\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0tocn32d\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-v6zvz3xo\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-v6zvz3xo\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hkii6r2e\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hkii6r2e\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-4ivcvxaw\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-4ivcvxaw\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1uullpp0\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1uullpp0\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-yebcvmwv\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-yebcvmwv\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lcu2fpm2\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lcu2fpm2\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-pqfuxarc\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-pqfuxarc\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-93o21f5x\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-93o21f5x\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_9f_mwpw\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_9f_mwpw\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qv3ug7af\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qv3ug7af\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n7acyf1z\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n7acyf1z\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n8a9ga_j\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n8a9ga_j\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2kc6rs9x\main.py", line 21, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2kc6rs9x\main.py", line 5, in hamming_distance
+    s = str(x%2) + 5
+        ~~~~~~~~~^~~
+TypeError: can only concatenate str (not "int") to str

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-f1r01ewd\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-h4dlml1x\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0pgihnyb\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-5lhxyetm\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xpo26tcd\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-raesi15o\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gb5wu9t2\main.py", line 9
+    if tong_uoc == x
+                    ^
+SyntaxError: expected ':'

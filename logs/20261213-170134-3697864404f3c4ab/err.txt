@@ -1,0 +1,12 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-aidk84hk\main.py", line 2, in <module>
+    danh_sach2 = list(map(int, input().split()))
+                               ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2zfe9_yk\main.py", line 2, in <module>
+    danh_sach2 = list(map(int, input().split()))
+                               ~~~~~^^
+EOFError: EOF when reading a line

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-60fzed9m\main.py", line 1
+    danh_sach = list(map(int, input().split())
+                    ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gj2610w1\main.py", line 1
+    danh_sach = list(map(int, input().split())
+                    ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-37_c53cr\main.py", line 1
+    danh_sach = list(map(int, input().split())
+                    ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-77hj2bxw\main.py", line 1
+    danh_sach = list(map(int, input().split())
+                    ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-vsihsnnj\main.py", line 1
+    danh_sach = list(map(int, input().split())
+                    ^
+SyntaxError: '(' was never closed

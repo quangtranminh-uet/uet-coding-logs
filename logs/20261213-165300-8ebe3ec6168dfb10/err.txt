@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_oyla5af\main.py", line 1, in <module>
+    t = tupple(map(int, input().split()))
+        ^^^^^^
+NameError: name 'tupple' is not defined. Did you mean: 'tuple'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-siw06ut0\main.py", line 1, in <module>
+    t = tupple(map(int, input().split()))
+        ^^^^^^
+NameError: name 'tupple' is not defined. Did you mean: 'tuple'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-a4e3506r\main.py", line 1, in <module>
+    t = tupple(map(int, input().split()))
+        ^^^^^^
+NameError: name 'tupple' is not defined. Did you mean: 'tuple'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xu434wib\main.py", line 1, in <module>
+    t = tupple(map(int, input().split()))
+        ^^^^^^
+NameError: name 'tupple' is not defined. Did you mean: 'tuple'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qw8h0r9r\main.py", line 1, in <module>
+    t = tupple(map(int, input().split()))
+        ^^^^^^
+NameError: name 'tupple' is not defined. Did you mean: 'tuple'?

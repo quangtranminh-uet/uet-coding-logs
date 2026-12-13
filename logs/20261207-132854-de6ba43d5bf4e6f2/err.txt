@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xdnjvj2u\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xdnjvj2u\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-s_2oszq7\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-s_2oszq7\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nieul84n\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nieul84n\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-t9a90m9k\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-t9a90m9k\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-cxasgy6n\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\quang\AppData\Local\Temp\py-run-cxasgy6n\main.py", line 5, in is_prime_number
+    for i in range(2, int(n ** 0.5) + 1):
+                          ^
+NameError: name 'n' is not defined
